@@ -12,9 +12,12 @@ para que te quedes con la ventaja.
 ## El riesgo que esta línea ataca: la dependencia ciega
 
 El dato más incómodo de toda la evidencia pública sobre IA y productividad te
-apunta a vos: PwC (2025) documentó que los perfiles junior que usan IA **sin
-metodología ni guía** rinden entre un **7 % y un 10 % peor** que sin IA. No
-es que la herramienta no funcione: es que usada sin criterio, te saca más de
+apunta a vos: en un ensayo controlado de Anthropic (Shen y Tamkin, 2026),
+desarrolladores mayormente junior que aprendieron una librería nueva con IA
+sacaron **17 puntos menos** en una evaluación de comprensión que quienes
+programaron a mano (50 % contra 67 %). Los que le delegaban todo el código
+quedaron por debajo del 40 %; los que usaban la IA para hacer preguntas
+conceptuales, por encima del 65 %. No es que la herramienta no funcione: es que usada sin criterio, te saca más de
 lo que te da.
 
 El mecanismo es fácil de reconocer y difícil de admitir:

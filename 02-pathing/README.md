@@ -12,8 +12,12 @@ elegís tu línea y seguís una ruta pensada para tu situación.
 La evidencia pública es contundente en los dos extremos. Los desarrolladores
 que usan IA con criterio completan tareas hasta un **55,8 % más rápido**
 (Peng et al., GitHub/MIT, 2023). Los que la usan sin metodología pueden
-rendir *peor* que sin IA: PwC (2025) midió entre un **7 % y un 10 % menos**
-en perfiles junior sin guía — el llamado *Junior Penalty*.
+salir perdiendo: en un ensayo de Anthropic (Shen y Tamkin, 2026),
+desarrolladores mayormente junior que delegaron el código a la IA mientras
+aprendían una librería nueva entendieron bastante menos lo que habían hecho
+(**50 % contra 67 %** en la evaluación), y en uno de METR (2025),
+desarrolladores experimentados tardaron un **19 % más** con IA aunque creían
+haber ido más rápido.
 
 Las mismas herramientas, resultados opuestos. La diferencia no está en la
 herramienta: está en el punto de partida de quien la usa. Por eso el tutorial

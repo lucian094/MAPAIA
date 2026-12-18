@@ -12,11 +12,16 @@
 MAPAIA es una metodología abierta para adoptar agentes de IA en el desarrollo de
 software **sin perder productividad en el intento**.
 
-Porque tener acceso a las herramientas no alcanza: la evidencia muestra que un
-desarrollador sin metodología puede incluso rendir *menos* con IA (el "Junior
-Penalty" documentado por PwC en 2025: entre -7% y -10% en perfiles junior sin
-guía), mientras que quienes las usan con criterio completan tareas hasta un
-55,8% más rápido ([Peng et al., GitHub/MIT, 2023](https://arxiv.org/abs/2302.06590)).
+Porque tener acceso a las herramientas no alcanza. En un ensayo controlado de
+Anthropic, desarrolladores mayormente junior que aprendieron una librería nueva
+con ayuda de IA entendieron menos lo que habían hecho (50 % contra 67 % en la
+evaluación), salvo los que usaron la IA para hacer preguntas y no solo para
+generar código ([Shen y Tamkin, 2026](https://arxiv.org/abs/2601.20245)). En
+otro, desarrolladores experimentados tardaron un 19 % más con IA en sus propios
+repositorios, aunque creían haber ido más rápido
+([METR, 2025](https://arxiv.org/abs/2507.09089)). Y en una tarea acotada,
+quienes usaron un asistente la terminaron un 55,8 % más rápido
+([Peng et al., GitHub/MIT, 2023](https://arxiv.org/abs/2302.06590)).
 
 La diferencia entre un caso y el otro no es la herramienta. Es el criterio.
 De eso se trata este repositorio.
@@ -46,9 +51,7 @@ un mapa de metro donde cada perfil es una línea y cada tema una estación.
 | [03 · Práctica](03-practica/) | Prompts, archivos de contexto, arquitectura agente-friendly, workflows |
 | [04 · Extensibilidad](04-extensibilidad/) | MCP, skills y plugins |
 
-> 🚧 **Proyecto en construcción.** El contenido se publica por fases; las
-> secciones vacías van a ir llenándose. Las issues y PRs son bienvenidas
-> ([cómo contribuir](CONTRIBUTING.md)).
+Las issues y PRs son bienvenidas ([cómo contribuir](CONTRIBUTING.md)).
 
 ## Licencia y autoría
 
