@@ -182,7 +182,7 @@ funcionan mejor que los pedidos gigantes.
 
 Estilo de desarrollo que consiste en pedirle todo al agente y aceptar lo que
 salga sin revisar el código. Funciona para prototipos descartables; aplicado a
-software que alguien va a mantener, es la receta del Junior Penalty que MAPAIA
+software que alguien va a mantener, es la receta de la dependencia ciega que MAPAIA
 intenta evitar.
 
 ## → Siguiente paso

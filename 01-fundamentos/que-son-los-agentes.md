@@ -175,9 +175,14 @@ Este es el dato que justifica que MAPAIA exista:
   como documentar o generar código nuevo… con un detalle importante: la
   ganancia caía fuerte en tareas complejas y en manos de desarrolladores con
   poca experiencia.
-- **PwC (2025)** documentó el llamado *Junior Penalty*: perfiles junior que
-  usaban IA **sin metodología ni guía** rindieron entre un **7 % y un 10 %
-  menos** que sin IA.
+- **Anthropic (Shen y Tamkin, 2026)**, en un ensayo controlado con
+  desarrolladores mayormente junior, encontró que quienes aprendieron una
+  librería nueva con IA entendieron menos lo que hicieron (**50 % contra
+  67 %** en la evaluación), salvo los que usaron la IA para preguntar y no
+  solo para generar código.
+- **METR (2025)** midió que desarrolladores experimentados tardaron un
+  **19 % más** con IA en sus propios repositorios, aunque creían haber ido
+  más rápido.
 
 Las mismas herramientas producen resultados opuestos. La variable que cambia
 no es el modelo: es el criterio con que se lo usa. Desarrollar ese criterio
